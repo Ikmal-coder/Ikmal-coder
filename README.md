@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Ikmal%20Hakim%20bin%20Zaki&fontSize=40&fontColor=ffffff&desc=Mechatronics%20Engineer%20%E2%80%A2%20Robotics%20%26%20AI%20Trainer&descAlignY=72&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Ikmal%20Hakim%20bin%20Zaki&fontSize=40&fontColor=ffffff&desc=Mechatronics%20Engineer%20and%20Robotics%20AI%20Trainer&descAlignY=72&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2C9CDB&center=true&vCenter=true&width=600&lines=I+build+robots+that+see+and+walk;I+teach+kids+to+build+robots+too;Python+%E2%80%A2+Raspberry+Pi+%E2%80%A2+OpenCV+%E2%80%A2+ROS+2" />
 
